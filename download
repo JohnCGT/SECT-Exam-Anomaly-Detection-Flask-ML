@@ -1,0 +1,22 @@
+# Virtual environment
+venv/
+
+# Trained model files — binary files, retrained on server
+models/*.pkl
+models/hmm/*.pkl
+
+# Python cache — auto-generated, not needed
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment variables file 
+.env
+
+# Windows system files
+Thumbs.db
+desktop.ini
+
+# VS Code settings
+.vscode/
+deploy-remote.ps1
