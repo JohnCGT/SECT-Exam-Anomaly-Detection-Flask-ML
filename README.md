@@ -1,4 +1,4 @@
-#SECT Exam Anomaly Detection Service
+## SECT Exam Anomaly Detection Service
 
 A Flask-based machine learning microservice that detects potential academic dishonesty during online exams by analyzing student behavior logs (tab switching, copy/paste, response timing, and keystroke rhythm). This service is the ML backend for **SECT** (thesis project), consumed by a Laravel web application over HTTP.
 
